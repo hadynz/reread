@@ -1,0 +1,15 @@
+name: An idea or something missing
+description: Something you'd like Re:read to do, or that stops you switching to it.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters to you
+      description: What you do today instead (Readwise, the Kindle notebook, a plugin, ...).

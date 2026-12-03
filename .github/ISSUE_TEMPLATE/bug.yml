@@ -1,0 +1,33 @@
+name: Something went wrong
+description: A bug, a crash, or something that doesn't work as you expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Please leave out your Amazon details, cookies, codes, keys, and any book or highlight you'd rather keep private.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Settings → About & privacy, or the TestFlight app.
+  - type: input
+    id: store
+    attributes:
+      label: Your Amazon store
+      description: For example amazon.com or amazon.co.uk. Sync problems often depend on it.
+  - type: input
+    id: device
+    attributes:
+      label: iPhone and iOS version
+  - type: textarea
+    id: more
+    attributes:
+      label: Anything else
+      description: Screenshots help. If it crashed, your install ID (Settings → About & privacy) lets us find the crash report.

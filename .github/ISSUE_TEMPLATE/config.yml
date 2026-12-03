@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Beta feedback form
+    url: https://forms.gle/N9uYLu4kKyMv9XT29
+    about: What you use today, what's missing, and what you'd pay.
+  - name: Privacy policy
+    url: https://hady.geek.nz/reread/privacy/
+    about: What leaves your phone, where it goes, and what you can do about it.
