@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Re:read privacy policy
 
-*Effective date: 4 December 2026*
+*Effective date: 5 December 2026*
 
 Re:read is an iPhone app that brings your Kindle highlights onto your phone and out to your notes app. It is built to keep your reading on your phone. This page says what leaves the phone, where it goes and what you can do about it.
 
@@ -27,13 +27,13 @@ Re:read is an iPhone app that brings your Kindle highlights onto your phone and 
 
 Settings → General → **Share usage and crash reports** is on by default and is one switch for both services below. When you turn it off, nothing more is sent, and the crash-report service is closed.
 
-**Usage counts: TelemetryDeck.** [TelemetryDeck](https://telemetrydeck.com) is a privacy-focused analytics service. Each event says something happened (a sync finished, a book was sent to Notion, the paywall opened) with fixed words and numbers: whether it worked or the error code, how many books or highlights, how long it took. Every event also carries: your Kindle store's region, which sources and destinations are connected, a size band for your library (for example "50 to 199 books"), whether you have unlocked the app, which AI providers have a key, roughly how long ago you installed, and the app version, iOS version, device model and language that TelemetryDeck adds. When you share a book or highlight, the app also records which app took it (for example Apple Notes or Obsidian) from a fixed list; anything not on the list is recorded as "other".
+**Usage counts: Amplitude.** [Amplitude](https://amplitude.com) is an analytics service; our project is in its EU data centre. Each event says something happened (a sync finished, a book was sent to Notion, the paywall opened) with fixed words and numbers: whether it worked or the error code, how many books or highlights, how long it took. Every event also carries: your Kindle store's region, which sources and destinations are connected, a size band for your library (for example "50 to 199 books"), whether you have unlocked the app, which AI providers have a key, roughly how long ago you installed, whether the app is a test, TestFlight or App Store build, and the app version, iOS version, device model, language and country setting that Amplitude adds. The app tells Amplitude not to send your IP address, mobile carrier or Apple's device identifiers, and sends only these events: Amplitude records nothing on its own (no screens, taps, sessions or network requests). Amplitude may infer an approximate location from the connection the events arrive on. When you share a book or highlight, the app also records which app took it (for example Apple Notes or Obsidian) from a fixed list; anything not on the list is recorded as "other".
 
 **Crash reports: Sentry, and Apple.** [Sentry](https://sentry.io) receives a report when the app crashes, freezes, or meets an Amazon, CrossPoint, Notion or AI response it can't read. A report holds the technical stack of the crash, device and iOS details, the app version, and fixed words saying which area and error code. Our Sentry project is in Sentry's EU region. We configured the app so that Sentry gets no screenshots, no record of what you tapped or which network requests were made, and no message or error text that could contain your content. Sentry may infer an approximate location (city level) from the connection it arrives on. If you also share crash data with app developers in iOS, or you use TestFlight, Apple sends us crash reports too; that depends on your iPhone's settings, not ours.
 
 **What is never in them:** book titles, authors, highlight or note text, Amazon identifiers for books, searches, AI questions or answers, server addresses, user names, cookies, passwords or keys.
 
-**The install ID.** The app makes a random identifier the first time it opens. It is not derived from your Amazon, Notion, CrossPoint or Apple account. TelemetryDeck stores it hashed, and Sentry receives it as the only user detail, so a crash can be matched to a report you send. Settings → About & privacy shows it. It is kept until you delete the app or erase its data. If you tell us your install ID, we can delete what was sent under it.
+**The install ID.** The app makes a random identifier the first time it opens. It is not derived from your Amazon, Notion, CrossPoint or Apple account. Amplitude receives it as the user and device identifier, and Sentry as the only user detail, so a crash can be matched to a report you send. Settings → About & privacy shows it. It is kept until you delete the app or erase its data. If you tell us your install ID, we can delete what was sent under it.
 
 ## Book details from Apple Books
 
@@ -81,7 +81,7 @@ Re:read is not directed at children under 13, and we don't knowingly collect the
 
 ## Where data is kept
 
-Usage counts (TelemetryDeck) and crash reports (Sentry) are processed in the EU. Other services you connect (Apple, Notion, Anthropic, Google, Amazon) work where they work.
+Usage counts (Amplitude) and crash reports (Sentry) are processed in the EU. Other services you connect (Apple, Notion, Anthropic, Google, Amazon) work where they work.
 
 ## Changes to this policy
 
