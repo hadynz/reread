@@ -5,7 +5,7 @@ permalink: /privacy/
 
 # Re:read privacy policy
 
-*Effective date: 5 December 2026*
+*Updated 31 December 2026*
 
 Re:read is an iPhone app that brings your Kindle highlights onto your phone and out to your notes app. It is built to keep your reading on your phone. This page says what leaves the phone, where it goes and what you can do about it.
 
@@ -15,6 +15,14 @@ Re:read is an iPhone app that brings your Kindle highlights onto your phone and 
 - Unless you turn it off, the app sends anonymous usage counts and crash reports. They hold error codes, counts and timings, never your books, highlights, searches or Amazon account.
 - A few things go straight from your phone to a service you chose or that the app needs: Amazon, Apple Books, Notion, your AI provider, your CrossPoint server. Each is listed below.
 - We don't sell data, show ads or track you across other apps and websites.
+
+## Website analytics
+
+The [Re:read homepage](https://hady.geek.nz/reread/) uses [Amplitude](https://amplitude.com) in the EU to count page views and clicks on the TestFlight invitation. These counts help us see which sites bring readers here and which links they use. A click tells us someone followed the invitation. We can’t tell whether they installed the app.
+
+Each page load gets a new random ID that connects clicks to that view. We don’t store this ID in cookies or browser storage, reuse it on another page load or connect it to your app install. We send the event time, a broad source category such as GitHub, screen width category, browser language and region setting, and which invitation link you used. Your region setting may differ from where you live.
+
+The event contains no full URLs, search text, book titles or IP address. Amplitude receives the connection from your browser and may infer a location from its network address. This analytics code runs only on the homepage. It stays off when your browser sends Global Privacy Control or Do Not Track. The usage switch inside the iPhone app controls only the app.
 
 ## What stays on your iPhone
 
