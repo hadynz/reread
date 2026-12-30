@@ -4,15 +4,15 @@ Re:read is an iPhone app that brings your Kindle highlights onto your phone and 
 
 Sign in to Amazon on Amazon's own page, sync, and your books and highlights are on your phone: search them, read them, and send a book to Notion or Obsidian, or share it as Markdown to any app. You can also add a CrossPoint server as a second source, and, with your own Claude or Gemini key, ask AI questions about your highlights.
 
-Your highlights and your Amazon sign-in stay on your iPhone. See the [privacy policy](privacy.md).
+Your highlights and your Amazon sign-in stay on your iPhone. See the [privacy policy](https://hady.geek.nz/reread/privacy/).
 
-This page is for testers and for support. The app's code is not here.
+[Explore Re:read](https://hady.geek.nz/reread/) or read on for beta testing and support.
 
 ## The beta
 
-Re:read is in a free beta on TestFlight, Apple's app for testing apps before release. Every feature is open to testers. The beta is by invitation for now; the link to join will be posted here when it opens.
+Re:read is in a free beta on TestFlight, Apple's app for testing apps before release. Every feature is open to testers. [Join the free beta](https://testflight.apple.com/join/fwNcsH4p).
 
-After launch, sync, your library, search and sending one book at a time stay free. Sending your whole library at once and AI questions beyond the first few are planned as a one-time purchase. The price isn't set, and we'd like to hear what you think is fair.
+We plan to keep syncing, reading, searching and sending one book at a time free. We’re considering a small one-time purchase for full-library exports and AI chat. We haven’t set a price yet. Your AI provider may charge separately, including during the beta.
 
 ## What to try
 

@@ -1,0 +1,1512 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="canonical" href="https://hady.geek.nz/reread/" />
+    <meta name="theme-color" content="#faf8f0" />
+    <title>Re:read — Kindle &amp; CrossPoint on iPhone</title>
+    <meta
+      name="description"
+      content="Bring Kindle and CrossPoint highlights to iPhone, export to Obsidian or Notion and ask AI about your books. Join the free Re:read beta on TestFlight."
+    />
+    <link rel="icon" href="assets/icon.png" />
+    <link rel="stylesheet" href="assets/style.css" />
+  </head>
+  <body class="paper" id="top">
+    <main>
+      <div class="opening">
+        <header class="wrap">
+          <a href="#top" aria-label="Re:read home"
+            ><span class="brand" aria-label="Reread">Re<i>:</i>read</span></a
+          >
+          <nav>
+            <a href="#inside">Export</a><a href="#ask">Ask AI</a><a href="#pricing">Pricing</a
+            ><a href="#faq">FAQ</a>
+          </nav>
+          <a class="beta" href="https://testflight.apple.com/join/fwNcsH4p">Join the beta</a>
+        </header>
+        <div class="hero wrap">
+          <div class="lead">
+            <h1>
+              <span class="topline">Your highlights,</span
+              ><span class="marked"
+                ><span class="word"
+                  ><span class="prefix">re<i>:</i></span
+                  ><em>leased</em></span
+                >.<svg aria-hidden="true" class="mark" viewBox="0 0 400 36" preserveAspectRatio="none">
+                  <path d="M1 23Q121 -3 377 8l19 4-12 3 16 6Q215 6 0 34L6 29Z" />
+                  <path d="M35 31 Q207 5 369 22Q227 13 35 34Z" /></svg
+              ></span>
+            </h1>
+            <p>
+              Send Kindle and CrossPoint highlights to Obsidian or Notion. Ask AI about your books with your
+              own key.
+            </p>
+            <div class="cta">
+              <a class="primary" href="https://testflight.apple.com/join/fwNcsH4p"
+                ><svg
+                  aria-hidden="true"
+                  class="ico apple"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  stroke-width="2"
+                >
+                  <path
+                    fill="currentColor"
+                    stroke="none"
+                    d="M17.3 12.4c0-2.2 1.8-3.4 1.9-3.5a4.3 4.3 0 0 0-3.5-1.8c-1.5-.2-2.9.9-3.7.9-.8 0-2-.9-3.3-.9-1.7 0-3.2 1-4.1 2.5-1.8 3-.4 7.5 1.3 10 1 1.2 1.9 2.6 3.2 2.6 1.2-.1 1.7-.8 3.3-.8 1.5 0 2 .8 3.4.8 1.4 0 2.2-1.2 3.1-2.5a11 11 0 0 0 1.4-3.1 4.4 4.4 0 0 1-3-4.2Zm-2.2-7a5 5 0 0 0 1.1-3.6 5 5 0 0 0-3.4 1.7 4.7 4.7 0 0 0-1.2 3.4 4 4 0 0 0 3.5-1.5Z"
+                  /></svg
+                >Join the free beta</a
+              ><span>iPhone via TestFlight<a href="#pricing">About pricing</a></span>
+            </div>
+          </div>
+          <div class="showcase">
+            <div class="still">
+              <div class="sun"></div>
+              <svg class="rays" aria-hidden="true" viewBox="0 0 84 86">
+                <path
+                  d="M12 62 2 57M34 33 13 9M69 23 67 1"
+                  stroke="currentColor"
+                  fill="none"
+                  stroke-width="5"
+                  stroke-linecap="round"
+                />
+              </svg>
+              <div aria-hidden="true" class="device">
+                <div class="display">
+                  <div class="status">
+                    <span>9:41</span><i></i>
+                    <div>
+                      <b>▂▅▇</b
+                      ><svg
+                        aria-hidden="true"
+                        class="ico wifi"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                        stroke-width="2"
+                      >
+                        <path
+                          stroke-width="2.8"
+                          d="M2.5 8.5q9.5-9 19 0M6 13q6-6 12 0M10 17q2-2 4 0M12 19v.1"
+                        /></svg
+                      ><em></em>
+                    </div>
+                  </div>
+                  <div class="screen">
+                    <div class="qfind">
+                      <svg
+                        aria-hidden="true"
+                        class="ico find"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                        stroke-width="2"
+                      >
+                        <circle cx="10.5" cy="10.5" r="7.5" />
+                        <path d="m16 16 5 5" />
+                      </svg>
+                      Find or ask…
+                    </div>
+                    <div class="sort">
+                      <svg
+                        aria-hidden="true"
+                        class="ico tick"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                        stroke-width="2"
+                      >
+                        <path d="m4.5 12.5 5 5 10-11" />
+                      </svg>
+                      Synced just now <b>Recent ⌄</b>
+                    </div>
+                    <div class="tiles">
+                      <div class="tile">
+                        <div>
+                          <span class="cover"
+                            ><img src="assets/covers/kings.jpg" alt="" width="180" height="270" /></span
+                          ><small>42</small>
+                        </div>
+                        <strong>The Way of Kings</strong><span>Brandon Sanderson</span>
+                      </div>
+                      <div class="tile">
+                        <div>
+                          <span class="cover"
+                            ><img src="assets/covers/threeus.jpg" alt="" width="180" height="270" /></span
+                          ><small>26</small>
+                        </div>
+                        <strong>The Three-Body Problem</strong><span>Cixin Liu</span>
+                      </div>
+                      <div class="tile">
+                        <div>
+                          <span class="cover"
+                            ><img src="assets/covers/cairo.jpg" alt="" width="180" height="270" /></span
+                          ><small>17</small>
+                        </div>
+                        <strong>Midnight in Cairo</strong><span>Raphael Cormack</span>
+                      </div>
+                      <div class="tile">
+                        <div>
+                          <span class="cover"
+                            ><img src="assets/covers/gtd.jpg" alt="" width="180" height="270" /></span
+                          ><small>28</small>
+                        </div>
+                        <strong>Getting Things Done</strong><span>David Allen</span>
+                      </div>
+                      <div class="tile">
+                        <div>
+                          <span class="cover"
+                            ><img src="assets/covers/team.jpg" alt="" width="180" height="270" /></span
+                          ><small>23</small>
+                        </div>
+                        <strong>The Five Dysfunctions of a Team</strong><span>Patrick Lencioni</span>
+                      </div>
+                      <div class="tile">
+                        <div>
+                          <span class="cover"
+                            ><img src="assets/covers/change.jpg" alt="" width="180" height="270" /></span
+                          ><small>31</small>
+                        </div>
+                        <strong>Immunity to Change</strong><span>Robert Kegan & Lisa Laskow Lahey</span>
+                      </div>
+                      <div class="tile">
+                        <div>
+                          <span class="cover"
+                            ><img src="assets/covers/dune.jpg" alt="" width="180" height="270" /></span
+                          ><small>36</small>
+                        </div>
+                        <strong>Dune</strong><span>Frank Herbert</span>
+                      </div>
+                      <div class="tile">
+                        <div>
+                          <span class="cover"
+                            ><img src="assets/covers/braiding.jpg" alt="" width="180" height="270" /></span
+                          ><small>47</small>
+                        </div>
+                        <strong>Braiding Sweetgrass</strong><span>Robin Wall Kimmerer</span>
+                      </div>
+                      <div class="tile">
+                        <div>
+                          <span class="cover"
+                            ><img src="assets/covers/outliers.jpg" alt="" width="180" height="270" /></span
+                          ><small>12</small>
+                        </div>
+                        <strong>Outliers</strong><span>Malcolm Gladwell</span>
+                      </div>
+                    </div>
+                    <div class="tabs">
+                      <span
+                        ><svg
+                          aria-hidden="true"
+                          class="ico books"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linejoin="round"
+                          stroke-linecap="round"
+                          stroke-width="2"
+                        >
+                          <path d="M4 5.5h7v13H4zM7.5 5.5v13M13 6.5l3.5-1 3.5 12-3.5 1z" /></svg
+                        >Library</span
+                      ><span
+                        ><svg
+                          aria-hidden="true"
+                          class="ico ask"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linejoin="round"
+                          stroke-linecap="round"
+                          stroke-width="2"
+                        >
+                          <path d="M21 11a9 8 0 0 1-10 8l-6 2 1-4A9 8 0 1 1 21 11Z" />
+                          <path stroke-width="2.3" d="M8 11h.1m4 0h.1m4 0h.1" /></svg
+                        >Ask</span
+                      ><span
+                        ><svg
+                          aria-hidden="true"
+                          class="ico gear"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linejoin="round"
+                          stroke-linecap="round"
+                          stroke-width="2"
+                        >
+                          <circle cx="12" cy="12" r="8.3" />
+                          <circle cx="12" cy="12" r="3.2" />
+                          <circle cx="12" cy="12" r="9.6" stroke-width="2" stroke-dasharray="2.5 3.52" /></svg
+                        >Settings</span
+                      >
+                    </div>
+                  </div>
+                  <div class="homebar"></div>
+                </div>
+              </div>
+              <a href="#examples" class="slip"
+                ><div>What can fantasy teach me about <mark>leadership?</mark></div>
+                <small
+                  ><svg
+                    aria-hidden="true"
+                    class="ico spark"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    stroke-width="2"
+                  >
+                    <path d="M11 2Q10 11 2 12q8 1 9 10 1-9 9-10-8-1-9-10ZM19 2v5m-2.5-2.5h5" />
+                  </svg>
+                  Ask my highlights</small
+                ></a
+              ><svg aria-hidden="true" class="loop" viewBox="0 0 210 145" fill="none">
+                <path
+                  d="M1 108C53 171 134 122 116 86C96 52 62 116 114 117C155 120 198 79 197 8M180 30Q196 15 196 5L207 32"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="3.4"
+                />
+              </svg>
+            </div>
+          </div>
+          <div class="pager">
+            <button class="motion" aria-label="Pause headlines">
+              <svg
+                aria-hidden="true"
+                class="ico pause"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                stroke-width="2"
+              >
+                <path stroke-width="3.5" d="M8 5v14M16 5v14" /></svg
+              ><svg
+                aria-hidden="true"
+                class="ico play"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                stroke-width="2"
+              >
+                <path fill="currentColor" d="M7 4v16l12-8Z" />
+              </svg></button
+            ><button class="step" aria-label="Show headline 1" aria-pressed="true"><span></span></button
+            ><button class="step" aria-label="Show headline 2" aria-pressed="false"><span></span></button
+            ><button class="step" aria-label="Show headline 3" aria-pressed="false"><span></span></button
+            ><button class="step" aria-label="Show headline 4" aria-pressed="false"><span></span></button>
+          </div>
+        </div>
+      </div>
+      <section id="inside">
+        <div class="wrap story">
+          <div class="story-text">
+            <span class="kicker">Library export</span>
+            <h2>Your highlights belong in your notes.</h2>
+            <p class="intro">
+              Export your entire library directly to Obsidian or Notion. Support for more major notes apps is
+              coming soon.
+            </p>
+            <div class="features">
+              <div>
+                <button data-feature="0" aria-expanded="false" aria-controls="feature0">
+                  <svg
+                    aria-hidden="true"
+                    class="ico books"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    stroke-width="2"
+                  >
+                    <path d="M4 5.5h7v13H4zM7.5 5.5v13M13 6.5l3.5-1 3.5 12-3.5 1z" /></svg
+                  >Connect Kindle or CrossPoint<svg
+                    aria-hidden="true"
+                    class="ico plus"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    stroke-width="2"
+                  >
+                    <path d="M4 12h16M12 4v16" />
+                  </svg>
+                </button>
+                <p id="feature0" hidden>
+                  Bring in your Kindle Notebook, connect the open-source
+                  <a href="https://github.com/crosspoint-reader/crosspoint-sync">CrossPoint Sync</a> server,
+                  or use both. Your books, highlights and notes come together on your iPhone.
+                </p>
+              </div>
+              <div>
+                <button data-feature="1" aria-expanded="true" aria-controls="feature1">
+                  <svg
+                    aria-hidden="true"
+                    class="ico send"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M8.5 10H7.4a1.65 1.65 0 0 0-1.65 1.65v6.7A1.65 1.65 0 0 0 7.4 20h9.2a1.65 1.65 0 0 0 1.65-1.65v-6.7A1.65 1.65 0 0 0 16.6 10h-1.1M12 14V4m-3.25 3.25L12 4l3.25 3.25"
+                    /></svg
+                  >Send your library to Obsidian<svg
+                    aria-hidden="true"
+                    class="ico plus"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    stroke-width="2"
+                  >
+                    <path d="M4 12h16M12 4v16" />
+                  </svg>
+                </button>
+                <p id="feature1">
+                  Choose a folder in your vault and send your whole library in one go. Each book gets a
+                  Markdown note, ready to link to the rest of your thinking.
+                </p>
+              </div>
+              <div>
+                <button data-feature="2" aria-expanded="false" aria-controls="feature2">
+                  <svg
+                    aria-hidden="true"
+                    class="ico send"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M8.5 10H7.4a1.65 1.65 0 0 0-1.65 1.65v6.7A1.65 1.65 0 0 0 7.4 20h9.2a1.65 1.65 0 0 0 1.65-1.65v-6.7A1.65 1.65 0 0 0 16.6 10h-1.1M12 14V4m-3.25 3.25L12 4l3.25 3.25"
+                    /></svg
+                  >Build a library in Notion<svg
+                    aria-hidden="true"
+                    class="ico plus"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    stroke-width="2"
+                  >
+                    <path d="M4 12h16M12 4v16" />
+                  </svg>
+                </button>
+                <p id="feature2" hidden>
+                  Choose a parent page and export your books as separate pages. Sending a book again replaces
+                  its page, so keep your own edits on a separate page.
+                </p>
+              </div>
+              <div>
+                <button data-feature="3" aria-expanded="false" aria-controls="feature3">
+                  <svg
+                    aria-hidden="true"
+                    class="ico send"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    stroke-width="2"
+                  >
+                    <path
+                      d="M8.5 10H7.4a1.65 1.65 0 0 0-1.65 1.65v6.7A1.65 1.65 0 0 0 7.4 20h9.2a1.65 1.65 0 0 0 1.65-1.65v-6.7A1.65 1.65 0 0 0 16.6 10h-1.1M12 14V4m-3.25 3.25L12 4l3.25 3.25"
+                    /></svg
+                  >Share a single book<svg
+                    aria-hidden="true"
+                    class="ico plus"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    stroke-width="2"
+                  >
+                    <path d="M4 12h16M12 4v16" />
+                  </svg>
+                </button>
+                <p id="feature3" hidden>
+                  For other apps, share a book’s highlights as Markdown or plain text through the iPhone share
+                  sheet.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="demo">
+            <div aria-hidden="true" class="device">
+              <div class="display">
+                <div class="status">
+                  <span>9:41</span><i></i>
+                  <div>
+                    <b>▂▅▇</b
+                    ><svg
+                      aria-hidden="true"
+                      class="ico wifi"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-linejoin="round"
+                      stroke-linecap="round"
+                      stroke-width="2"
+                    >
+                      <path
+                        stroke-width="2.8"
+                        d="M2.5 8.5q9.5-9 19 0M6 13q6-6 12 0M10 17q2-2 4 0M12 19v.1"
+                      /></svg
+                    ><em></em>
+                  </div>
+                </div>
+                <div class="panel" data-panel="0" hidden>
+                  <div class="screen">
+                    <div class="qfind">
+                      <svg
+                        aria-hidden="true"
+                        class="ico find"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                        stroke-width="2"
+                      >
+                        <circle cx="10.5" cy="10.5" r="7.5" />
+                        <path d="m16 16 5 5" />
+                      </svg>
+                      Find or ask…
+                    </div>
+                    <div class="sort">
+                      <svg
+                        aria-hidden="true"
+                        class="ico tick"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                        stroke-width="2"
+                      >
+                        <path d="m4.5 12.5 5 5 10-11" />
+                      </svg>
+                      Synced just now <b>Recent ⌄</b>
+                    </div>
+                    <div class="tiles">
+                      <div class="tile">
+                        <div>
+                          <span class="cover"
+                            ><img src="assets/covers/station.jpg" alt="" width="180" height="270" /></span
+                          ><small>23</small>
+                        </div>
+                        <strong>Station Eleven</strong><span>Emily St. John Mandel</span>
+                      </div>
+                      <div class="tile">
+                        <div>
+                          <span class="cover"
+                            ><img src="assets/covers/atomic.jpg" alt="" width="180" height="270" /></span
+                          ><small>38</small>
+                        </div>
+                        <strong>Atomic Habits</strong><span>James Clear</span>
+                      </div>
+                      <div class="tile">
+                        <div>
+                          <span class="cover"
+                            ><img src="assets/covers/kings.jpg" alt="" width="180" height="270" /></span
+                          ><small>42</small>
+                        </div>
+                        <strong>The Way of Kings</strong><span>Brandon Sanderson</span>
+                      </div>
+                      <div class="tile">
+                        <div>
+                          <span class="cover"
+                            ><img src="assets/covers/change.jpg" alt="" width="180" height="270" /></span
+                          ><small>31</small>
+                        </div>
+                        <strong>Immunity to Change</strong><span>Robert Kegan & Lisa Laskow Lahey</span>
+                      </div>
+                      <div class="tile">
+                        <div>
+                          <span class="cover"
+                            ><img src="assets/covers/overstory.jpg" alt="" width="180" height="270" /></span
+                          ><small>17</small>
+                        </div>
+                        <strong>The Overstory</strong><span>Richard Powers</span>
+                      </div>
+                      <div class="tile">
+                        <div>
+                          <span class="cover"
+                            ><img src="assets/covers/gtd.jpg" alt="" width="180" height="270" /></span
+                          ><small>28</small>
+                        </div>
+                        <strong>Getting Things Done</strong><span>David Allen</span>
+                      </div>
+                      <div class="tile">
+                        <div>
+                          <span class="cover"
+                            ><img src="assets/covers/outliers.jpg" alt="" width="180" height="270" /></span
+                          ><small>12</small>
+                        </div>
+                        <strong>Outliers</strong><span>Malcolm Gladwell</span>
+                      </div>
+                      <div class="tile">
+                        <div>
+                          <span class="cover"
+                            ><img src="assets/covers/cairo.jpg" alt="" width="180" height="270" /></span
+                          ><small>17</small>
+                        </div>
+                        <strong>Midnight in Cairo</strong><span>Raphael Cormack</span>
+                      </div>
+                      <div class="tile">
+                        <div>
+                          <span class="cover"
+                            ><img src="assets/covers/meditations.jpg" alt="" width="180" height="270" /></span
+                          ><small>55</small>
+                        </div>
+                        <strong>Meditations</strong><span>Marcus Aurelius</span>
+                      </div>
+                    </div>
+                    <div class="tabs">
+                      <span
+                        ><svg
+                          aria-hidden="true"
+                          class="ico books"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linejoin="round"
+                          stroke-linecap="round"
+                          stroke-width="2"
+                        >
+                          <path d="M4 5.5h7v13H4zM7.5 5.5v13M13 6.5l3.5-1 3.5 12-3.5 1z" /></svg
+                        >Library</span
+                      ><span
+                        ><svg
+                          aria-hidden="true"
+                          class="ico ask"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linejoin="round"
+                          stroke-linecap="round"
+                          stroke-width="2"
+                        >
+                          <path d="M21 11a9 8 0 0 1-10 8l-6 2 1-4A9 8 0 1 1 21 11Z" />
+                          <path stroke-width="2.3" d="M8 11h.1m4 0h.1m4 0h.1" /></svg
+                        >Ask</span
+                      ><span
+                        ><svg
+                          aria-hidden="true"
+                          class="ico gear"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-linejoin="round"
+                          stroke-linecap="round"
+                          stroke-width="2"
+                        >
+                          <circle cx="12" cy="12" r="8.3" />
+                          <circle cx="12" cy="12" r="3.2" />
+                          <circle cx="12" cy="12" r="9.6" stroke-width="2" stroke-dasharray="2.5 3.52" /></svg
+                        >Settings</span
+                      >
+                    </div>
+                  </div>
+                </div>
+                <div class="panel" data-panel="1">
+                  <div class="exportScreen">
+                    <span class="dest-label"
+                      ><svg
+                        aria-hidden="true"
+                        class="ico books"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                        stroke-width="2"
+                      >
+                        <path d="M4 5.5h7v13H4zM7.5 5.5v13M13 6.5l3.5-1 3.5 12-3.5 1z" />
+                      </svg>
+                      Obsidian</span
+                    >
+                    <h4>Reading notes</h4>
+                    <span class="mocklabel">Vault folder · 30 books</span>
+                    <div class="export-list">
+                      <div>
+                        <span class="cover"
+                          ><img src="assets/covers/kings.jpg" alt="" width="180" height="270"
+                        /></span>
+                        <div><b>The Way of Kings.md</b><span>42 highlights</span></div>
+                      </div>
+                      <div>
+                        <span class="cover"
+                          ><img src="assets/covers/braiding.jpg" alt="" width="180" height="270"
+                        /></span>
+                        <div><b>Braiding Sweetgrass.md</b><span>47 highlights</span></div>
+                      </div>
+                      <div>
+                        <span class="cover"
+                          ><img src="assets/covers/threeus.jpg" alt="" width="180" height="270"
+                        /></span>
+                        <div><b>The Three-Body Problem.md</b><span>26 highlights</span></div>
+                      </div>
+                      <div>
+                        <span class="cover"
+                          ><img src="assets/covers/cairo.jpg" alt="" width="180" height="270"
+                        /></span>
+                        <div><b>Midnight in Cairo.md</b><span>17 highlights</span></div>
+                      </div>
+                      <div>
+                        <span class="cover"
+                          ><img src="assets/covers/gtd.jpg" alt="" width="180" height="270"
+                        /></span>
+                        <div><b>Getting Things Done.md</b><span>28 highlights</span></div>
+                      </div>
+                      <div>
+                        <span class="cover"
+                          ><img src="assets/covers/dune.jpg" alt="" width="180" height="270"
+                        /></span>
+                        <div><b>Dune.md</b><span>36 highlights</span></div>
+                      </div>
+                      <div>
+                        <span class="cover"
+                          ><img src="assets/covers/station.jpg" alt="" width="180" height="270"
+                        /></span>
+                        <div><b>Station Eleven.md</b><span>23 highlights</span></div>
+                      </div>
+                      <div>
+                        <span class="cover"
+                          ><img src="assets/covers/outliers.jpg" alt="" width="180" height="270"
+                        /></span>
+                        <div><b>Outliers.md</b><span>12 highlights</span></div>
+                      </div>
+                      <div>
+                        <span class="cover"
+                          ><img src="assets/covers/earthsea.jpg" alt="" width="180" height="270"
+                        /></span>
+                        <div><b>A Wizard of Earthsea.md</b><span>21 highlights</span></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="panel" data-panel="2" hidden>
+                  <div class="exportScreen">
+                    <span class="dest-label"
+                      ><svg
+                        aria-hidden="true"
+                        class="ico send"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                        stroke-width="2"
+                      >
+                        <path
+                          d="M8.5 10H7.4a1.65 1.65 0 0 0-1.65 1.65v6.7A1.65 1.65 0 0 0 7.4 20h9.2a1.65 1.65 0 0 0 1.65-1.65v-6.7A1.65 1.65 0 0 0 16.6 10h-1.1M12 14V4m-3.25 3.25L12 4l3.25 3.25"
+                        />
+                      </svg>
+                      Notion</span
+                    >
+                    <h4>Reading notes</h4>
+                    <span class="mocklabel">Notion page · 30 books</span>
+                    <div class="export-list">
+                      <div>
+                        <span class="cover"
+                          ><img src="assets/covers/piranesi.jpg" alt="" width="180" height="270"
+                        /></span>
+                        <div><b>Piranesi</b><span>31 highlights</span></div>
+                      </div>
+                      <div>
+                        <span class="cover"
+                          ><img src="assets/covers/deep.jpg" alt="" width="180" height="270"
+                        /></span>
+                        <div><b>Deep Work</b><span>26 highlights</span></div>
+                      </div>
+                      <div>
+                        <span class="cover"
+                          ><img src="assets/covers/neverlet.jpg" alt="" width="180" height="270"
+                        /></span>
+                        <div><b>Never Let Me Go</b><span>18 highlights</span></div>
+                      </div>
+                      <div>
+                        <span class="cover"
+                          ><img src="assets/covers/team.jpg" alt="" width="180" height="270"
+                        /></span>
+                        <div><b>The Five Dysfunctions of a Team</b><span>23 highlights</span></div>
+                      </div>
+                      <div>
+                        <span class="cover"
+                          ><img src="assets/covers/atomic.jpg" alt="" width="180" height="270"
+                        /></span>
+                        <div><b>Atomic Habits</b><span>38 highlights</span></div>
+                      </div>
+                      <div>
+                        <span class="cover"
+                          ><img src="assets/covers/martian.jpg" alt="" width="180" height="270"
+                        /></span>
+                        <div><b>The Martian</b><span>19 highlights</span></div>
+                      </div>
+                      <div>
+                        <span class="cover"
+                          ><img src="assets/covers/circe.jpg" alt="" width="180" height="270"
+                        /></span>
+                        <div><b>Circe</b><span>32 highlights</span></div>
+                      </div>
+                      <div>
+                        <span class="cover"
+                          ><img src="assets/covers/gtd.jpg" alt="" width="180" height="270"
+                        /></span>
+                        <div><b>Getting Things Done</b><span>28 highlights</span></div>
+                      </div>
+                      <div>
+                        <span class="cover"
+                          ><img src="assets/covers/kings.jpg" alt="" width="180" height="270"
+                        /></span>
+                        <div><b>The Way of Kings</b><span>42 highlights</span></div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="panel" data-panel="3" hidden>
+                  <div class="sender">
+                    <div class="sharehead">
+                      <svg
+                        aria-hidden="true"
+                        class="ico send"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-linejoin="round"
+                        stroke-linecap="round"
+                        stroke-width="2"
+                      >
+                        <path
+                          d="M8.5 10H7.4a1.65 1.65 0 0 0-1.65 1.65v6.7A1.65 1.65 0 0 0 7.4 20h9.2a1.65 1.65 0 0 0 1.65-1.65v-6.7A1.65 1.65 0 0 0 16.6 10h-1.1M12 14V4m-3.25 3.25L12 4l3.25 3.25"
+                        />
+                      </svg>
+                    </div>
+                    <span class="cover"
+                      ><img src="assets/covers/cairo.jpg" alt="" width="180" height="270"
+                    /></span>
+                    <h4>Midnight in Cairo</h4>
+                    <p>Raphael Cormack · 17 highlights</p>
+                    <div class="destinations">
+                      <b>Share as Markdown</b><b>Share as plain text</b><b>Send to Notion</b
+                      ><b>Send to Obsidian</b>
+                    </div>
+                  </div>
+                </div>
+                <div class="homebar"></div>
+              </div>
+            </div>
+            <a class="library-jump" href="#search">Browse the sample library</a>
+          </div>
+        </div>
+      </section>
+      <section id="ask">
+        <div class="wrap sample">
+          <div>
+            <span class="kicker">Ask your highlights</span>
+            <h2>What can fiction teach you about leadership?</h2>
+            <p>
+              Ask a question across your whole library. See what connects a hobbit to a management book, or
+              follow a thread about home from ancient Greece to a world after a pandemic.
+            </p>
+            <p class="key-info">
+              Bring your own Claude or Gemini API key. Your iPhone sends relevant passages directly to your
+              provider. Usage charges may apply.
+            </p>
+          </div>
+          <div class="sandbox" id="examples">
+            <div class="modes">
+              <button data-mode="ask" aria-pressed="true">
+                <svg
+                  aria-hidden="true"
+                  class="ico spark"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  stroke-width="2"
+                >
+                  <path d="M11 2Q10 11 2 12q8 1 9 10 1-9 9-10-8-1-9-10ZM19 2v5m-2.5-2.5h5" />
+                </svg>
+                Ask AI</button
+              ><button id="search" data-mode="search" aria-pressed="false">
+                <svg
+                  aria-hidden="true"
+                  class="ico find"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  stroke-width="2"
+                >
+                  <circle cx="10.5" cy="10.5" r="7.5" />
+                  <path d="m16 16 5 5" />
+                </svg>
+                Search notes
+              </button>
+            </div>
+            <div class="askbox">
+              <div class="topics">
+                <button data-topic="0" aria-pressed="true">Leadership</button
+                ><button data-topic="1" aria-pressed="false">Mindfulness</button
+                ><button data-topic="2" aria-pressed="false">Change</button
+                ><button data-topic="3" aria-pressed="false">Creativity</button
+                ><button data-topic="4" aria-pressed="false">Time</button
+                ><button data-topic="5" aria-pressed="false">Home</button>
+              </div>
+              <div class="answer" aria-live="polite"></div>
+            </div>
+            <div class="matches" hidden>
+              <div class="library-line">
+                <strong>30 books · 90 notes</strong
+                ><button id="browse" aria-expanded="false">Browse books</button>
+              </div>
+              <label
+                ><svg
+                  aria-hidden="true"
+                  class="ico find"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  stroke-width="2"
+                >
+                  <circle cx="10.5" cy="10.5" r="7.5" />
+                  <path d="m16 16 5 5" /></svg
+                ><input
+                  type="search"
+                  aria-label="Search sample notes"
+                  autocomplete="off"
+                  placeholder="Title, author or keywords"
+                  value="trust"
+              /></label>
+              <div class="suggest">
+                <button data-term="trust">trust</button><button data-term="attention">attention</button
+                ><button data-term="time">time</button><button data-term="change">change</button
+                ><button data-term="home">home</button><button data-term="creativity">creativity</button>
+              </div>
+              <div id="summary" role="status"></div>
+              <div class="results" tabindex="0" aria-label="Matching notes"></div>
+              <div id="grid" hidden></div>
+            </div>
+            <small
+              >Sample notes and answers are illustrative. Select a cover to read the notes behind an
+              answer.</small
+            >
+          </div>
+        </div>
+      </section>
+      <section id="pricing">
+        <div class="wrap cost">
+          <div>
+            <span class="kicker">Pricing</span>
+            <h2>Free during<br />the beta.</h2>
+            <p>
+              Do you mainly use Readwise to get highlights into your notes? Try exporting your whole library
+              with Re:read while every feature is free.
+            </p>
+            <a class="primary" href="https://testflight.apple.com/join/fwNcsH4p"
+              ><svg
+                aria-hidden="true"
+                class="ico apple"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-linejoin="round"
+                stroke-linecap="round"
+                stroke-width="2"
+              >
+                <path
+                  fill="currentColor"
+                  stroke="none"
+                  d="M17.3 12.4c0-2.2 1.8-3.4 1.9-3.5a4.3 4.3 0 0 0-3.5-1.8c-1.5-.2-2.9.9-3.7.9-.8 0-2-.9-3.3-.9-1.7 0-3.2 1-4.1 2.5-1.8 3-.4 7.5 1.3 10 1 1.2 1.9 2.6 3.2 2.6 1.2-.1 1.7-.8 3.3-.8 1.5 0 2 .8 3.4.8 1.4 0 2.2-1.2 3.1-2.5a11 11 0 0 0 1.4-3.1 4.4 4.4 0 0 1-3-4.2Zm-2.2-7a5 5 0 0 0 1.1-3.6 5 5 0 0 0-3.4 1.7 4.7 4.7 0 0 0-1.2 3.4 4 4 0 0 0 3.5-1.5Z"
+                /></svg
+              >Join the free beta</a
+            >
+          </div>
+          <div class="plans">
+            <div>
+              <strong>After the beta</strong>
+              <p>We plan to keep syncing, reading, searching and exporting one book at a time free.</p>
+            </div>
+            <div>
+              <strong>What we’re considering</strong>
+              <p>
+                We’re leaning toward a small, one-time purchase for two features. We haven’t set a price yet.
+              </p>
+              <ul>
+                <li>
+                  <svg
+                    aria-hidden="true"
+                    class="ico tick"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    stroke-width="2"
+                  >
+                    <path d="m4.5 12.5 5 5 10-11" /></svg
+                  >Export your entire library to Obsidian or Notion
+                </li>
+                <li>
+                  <svg
+                    aria-hidden="true"
+                    class="ico tick"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                    stroke-width="2"
+                  >
+                    <path d="m4.5 12.5 5 5 10-11" /></svg
+                  >Ask AI questions across your highlights
+                </li>
+              </ul>
+              <p>AI uses your own API key. Your provider may charge for usage, including during the beta.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section id="faq">
+        <div class="wrap faq">
+          <h2>Questions</h2>
+          <div>
+            <details>
+              <summary>
+                How do I join the beta?<svg
+                  aria-hidden="true"
+                  class="ico plus"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  stroke-width="2"
+                >
+                  <path d="M4 12h16M12 4v16" />
+                </svg>
+              </summary>
+              <p>
+                Open the <a href="https://testflight.apple.com/join/fwNcsH4p">Re:read invitation</a> on an
+                iPhone running iOS 18 or later. Apple will guide you through installing TestFlight and
+                accepting the invitation. All features are free during the beta.
+              </p>
+            </details>
+            <details>
+              <summary>
+                Can I use CrossPoint without Kindle?<svg
+                  aria-hidden="true"
+                  class="ico plus"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  stroke-width="2"
+                >
+                  <path d="M4 12h16M12 4v16" />
+                </svg>
+              </summary>
+              <p>
+                Yes. Connect
+                <a href="https://github.com/crosspoint-reader/crosspoint-sync">CrossPoint Sync</a>, the
+                open-source server for e-reader highlights. You can use the hosted service or your own server.
+                Connect Kindle as well if you want both sources in one library.
+              </p>
+            </details>
+            <details>
+              <summary>
+                How do I bring my Kindle highlights over?<svg
+                  aria-hidden="true"
+                  class="ico plus"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  stroke-width="2"
+                >
+                  <path d="M4 12h16M12 4v16" />
+                </svg>
+              </summary>
+              <p>
+                Sign in on Amazon’s own page. Re:read reads your Kindle Notebook directly from your iPhone. It
+                checks for updates when you open the app, or you can tap Sync now. You don’t need a Readwise
+                account.
+              </p>
+            </details>
+            <details>
+              <summary>
+                Which apps support direct export?<svg
+                  aria-hidden="true"
+                  class="ico plus"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  stroke-width="2"
+                >
+                  <path d="M4 12h16M12 4v16" />
+                </svg>
+              </summary>
+              <p>
+                Today you can export your library directly to Obsidian and Notion. More destinations are
+                planned. For other apps, you can share one book as Markdown or plain text using the iPhone
+                share sheet.
+              </p>
+            </details>
+            <details>
+              <summary>
+                What will Re:read cost?<svg
+                  aria-hidden="true"
+                  class="ico plus"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  stroke-width="2"
+                >
+                  <path d="M4 12h16M12 4v16" />
+                </svg>
+              </summary>
+              <p>
+                All features are free to try in the beta. We’re considering a small, one-time purchase for
+                full-library export and AI chat. We haven’t set a price yet. If you use AI, your provider may
+                charge separately.
+              </p>
+            </details>
+            <details>
+              <summary>
+                Do I need an AI subscription?<svg
+                  aria-hidden="true"
+                  class="ico plus"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  stroke-width="2"
+                >
+                  <path d="M4 12h16M12 4v16" />
+                </svg>
+              </summary>
+              <p>
+                AI chat uses your own Claude or Gemini API key. Your provider sets the terms and may charge
+                for use, even during the free beta. You can sync, search and export without an AI key.
+              </p>
+            </details>
+            <details>
+              <summary>
+                Who can see what I read?<svg
+                  aria-hidden="true"
+                  class="ico plus"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  stroke-width="2"
+                >
+                  <path d="M4 12h16M12 4v16" />
+                </svg>
+              </summary>
+              <p>
+                Your library lives on your iPhone. Re:read’s servers never receive your Kindle highlights or
+                Amazon sign-in. Exporting sends content to the destination you choose. Optional AI chat uses
+                your own Claude or Gemini key and sends relevant passages to that provider.
+                <a href="privacy/">Read the privacy policy</a>.
+              </p>
+            </details>
+            <details>
+              <summary>
+                Do I need the Obsidian plugin?<svg
+                  aria-hidden="true"
+                  class="ico plus"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-linejoin="round"
+                  stroke-linecap="round"
+                  stroke-width="2"
+                >
+                  <path d="M4 12h16M12 4v16" />
+                </svg>
+              </summary>
+              <p>
+                No. Re:read works on its own. It comes from the creator of
+                <a href="https://github.com/hadynz/obsidian-kindle-plugin">Kindle Highlights for Obsidian</a>,
+                the desktop plugin that inspired it.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+      <section class="end">
+        <img src="assets/icon.png" width="76" height="76" alt="" />
+        <h2>Give your highlights<br />a second read.</h2>
+        <div class="cta">
+          <a class="primary" href="https://testflight.apple.com/join/fwNcsH4p"
+            ><svg
+              aria-hidden="true"
+              class="ico apple"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              stroke-width="2"
+            >
+              <path
+                fill="currentColor"
+                stroke="none"
+                d="M17.3 12.4c0-2.2 1.8-3.4 1.9-3.5a4.3 4.3 0 0 0-3.5-1.8c-1.5-.2-2.9.9-3.7.9-.8 0-2-.9-3.3-.9-1.7 0-3.2 1-4.1 2.5-1.8 3-.4 7.5 1.3 10 1 1.2 1.9 2.6 3.2 2.6 1.2-.1 1.7-.8 3.3-.8 1.5 0 2 .8 3.4.8 1.4 0 2.2-1.2 3.1-2.5a11 11 0 0 0 1.4-3.1 4.4 4.4 0 0 1-3-4.2Zm-2.2-7a5 5 0 0 0 1.1-3.6 5 5 0 0 0-3.4 1.7 4.7 4.7 0 0 0-1.2 3.4 4 4 0 0 0 3.5-1.5Z"
+              /></svg
+            >Join the free beta</a
+          ><span>iPhone via TestFlight<a href="#pricing">About pricing</a></span>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <span class="brand" aria-label="Reread">Re<i>:</i>read</span
+      ><span class="made">Made with <span role="img" aria-label="love">❤️</span> in New Zealand</span>
+      <div class="links"><a href="privacy/">Privacy</a><a href="support/">Support</a></div>
+    </footer>
+    <script type="application/json" id="data">
+      {
+        "slides": [
+          ["Your highlights,", "leased"],
+          ["An old idea,", "visited"],
+          ["A feeling,", "kindled"],
+          ["A favorite line,", "read"]
+        ],
+        "questions": [
+          [
+            "Leadership",
+            "What can fantasy teach me about leading a team?",
+            "Earn trust in the small moments.",
+            "Kaladin learns the names of people everyone else has written off. Bilbo helps his companions when he could slip away. Read alongside Lencioni’s fable, both scenes suggest a way to make honesty feel safer on a team.",
+            "At your next meeting, name something you need help with before asking anyone else to speak.",
+            [0, 13, 6]
+          ],
+          [
+            "Mindfulness",
+            "What do my fantasy and science fiction notes say about mindfulness?",
+            "Look again before you explain.",
+            "Piranesi keeps a journal of the same halls and tides. In The Three-Body Problem, the sky seems to break its own rules. Both reward the kind of attention Kimmerer brings to an ordinary patch of green.",
+            "Walk a familiar route and write down three details you have never noticed before.",
+            [14, 1, 10]
+          ],
+          [
+            "Change",
+            "Why do I keep putting off the same task?",
+            "A clear next step can still feel risky.",
+            "David Allen would ask for the next action. James Clear would make it easy to start. Kegan and Lahey add another question. What might you be protecting by leaving the task unfinished?",
+            "If sending the email feels risky, draft it and ask someone you trust to read it first.",
+            [3, 19, 4]
+          ],
+          [
+            "Creativity",
+            "What can I learn about getting unstuck from a botanist stranded on Mars?",
+            "Give the problem a smaller room.",
+            "Watney has to grow food with what he has on Mars. Calvino can conjure a city from a single detail. Both bring to mind Rick Rubin’s experiment of taking one sound out of a piece to hear it differently.",
+            "Try explaining your project with one object on your desk. See which detail suddenly matters.",
+            [9, 23, 21]
+          ],
+          [
+            "Time",
+            "If I save an hour at work, where does it go?",
+            "Decide what the hour is for.",
+            "Newport protects time for concentrated work. Burkeman asks which of our finite hours we want to give to it. Pang makes a case for spending some of that time away from the desk, letting ideas develop on a walk.",
+            "Put the walk on your calendar first. Then decide which task deserves the hour before it.",
+            [18, 20, 29]
+          ],
+          [
+            "Home",
+            "Why do I keep saving passages about ordinary objects?",
+            "Home fits inside small things.",
+            "A cassette in Never Let Me Go and a phone in the museum in Station Eleven both carry whole relationships. In The Odyssey, a detail about the marriage bed lets Penelope recognize the person who has come home.",
+            "Pick an object you would take with you in a move. Write down the first person it makes you think of.",
+            [12, 11, 22]
+          ]
+        ],
+        "books": [
+          [
+            "The Way of Kings",
+            "Brandon Sanderson",
+            "<span class=\"cover\"><img src=\"assets/covers/kings.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "Kaladin earns trust in Bridge Four by showing up for people before asking them to follow.",
+            "When the whole journey feels too big, bring attention back to the next step.",
+            "Leadership in the bridge crew begins with learning the names of people everyone else has written off."
+          ],
+          [
+            "The Three-Body Problem",
+            "Cixin Liu",
+            "<span class=\"cover\"><img src=\"assets/covers/threeus.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "When the sky stops behaving as expected, the urge to find an answer gets in the way of looking.",
+            "What would change if I let myself sit with uncertainty for one more minute?",
+            "When an explanation feels obvious, ask which observations would change my mind."
+          ],
+          [
+            "Midnight in Cairo",
+            "Raphael Cormack",
+            "<span class=\"cover\"><img src=\"assets/covers/cairo.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "A stage looks very different once you know who had to build it.",
+            "Leadership can mean making a place where someone else gets to be seen.",
+            "Creativity needs a room, an audience and someone willing to pay the musicians."
+          ],
+          [
+            "Getting Things Done",
+            "David Allen",
+            "<span class=\"cover\"><img src=\"assets/covers/gtd.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "Write down the next action so the rest of the project can leave your head.",
+            "Try ending every meeting with a named owner and a single next step.",
+            "A list I trust can hold a thought until I have time to act on it."
+          ],
+          [
+            "Immunity to Change",
+            "Robert Kegan & Lisa Laskow Lahey",
+            "<span class=\"cover\"><img src=\"assets/covers/change.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "A habit I want to change may be protecting something I value.",
+            "Before changing the plan, ask what makes the old one feel safe.",
+            "The next step is to test one assumption gently enough that I will actually do it."
+          ],
+          [
+            "Outliers",
+            "Malcolm Gladwell",
+            "<span class=\"cover\"><img src=\"assets/covers/outliers.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "When I admire a skill, ask who gave that person the chance to practice.",
+            "Notice which people on the team get the most opportunities to learn.",
+            "Talent is easy to see on the day of the performance. Who made the years of practice possible?"
+          ],
+          [
+            "The Five Dysfunctions of a Team",
+            "Patrick Lencioni",
+            "<span class=\"cover\"><img src=\"assets/covers/team.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "Trust makes it possible to admit a mistake while there is still time to fix it.",
+            "A useful leadership habit is to ask for help before expecting the team to do it.",
+            "The conversations we avoid in the meeting tend to return in the corridor."
+          ],
+          [
+            "Dune",
+            "Frank Herbert",
+            "<span class=\"cover\"><img src=\"assets/covers/dune.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "A leader who can see several futures might still miss what people need today.",
+            "Fear narrows attention. I want to notice what drops out of view when I feel rushed.",
+            "On Arrakis, a glass of water tells you who has power. What do we waste without noticing?"
+          ],
+          [
+            "A Wizard of Earthsea",
+            "Ursula K. Le Guin",
+            "<span class=\"cover\"><img src=\"assets/covers/earthsea.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "Ged’s first mistake is a performance. He wants a rival to see what he can do.",
+            "I keep reading the shadow as the part of myself I would rather outrun than understand.",
+            "Mindfulness in this story looks like waiting long enough to learn a thing’s true name."
+          ],
+          [
+            "The Martian",
+            "Andy Weir",
+            "<span class=\"cover\"><img src=\"assets/covers/martian.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "Watney’s potato experiment starts with a count of meals. Good decisions often start with a unit I can measure.",
+            "Leadership from far away depends on how quickly the team can admit that a plan has failed.",
+            "Creativity gets very practical when the nearest hardware store is on another planet."
+          ],
+          [
+            "Braiding Sweetgrass",
+            "Robin Wall Kimmerer",
+            "<span class=\"cover\"><img src=\"assets/covers/braiding.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "Attention changes a walk. First I see a patch of green, then I start to recognize neighbors.",
+            "What would reciprocity look like here? Learn the name of one plant, then learn what helps it grow.",
+            "A gift creates a relationship that outlasts the moment of receiving it. How often do I treat time like a gift?"
+          ],
+          [
+            "Station Eleven",
+            "Emily St. John Mandel",
+            "<span class=\"cover\"><img src=\"assets/covers/station.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "The orchestra carries instruments through a world where every extra kilo matters. Beauty has weight.",
+            "Memory gathers around ordinary objects. A phone in a museum can tell a story about everyone who once called.",
+            "The actors keep making plans together. Trust can begin with something as simple as the next rehearsal."
+          ],
+          [
+            "Never Let Me Go",
+            "Kazuo Ishiguro",
+            "<span class=\"cover\"><img src=\"assets/covers/neverlet.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "Kathy’s memory circles back to schoolyard details as if the order might change the ending.",
+            "A cassette becomes a kind of home. Which song would I keep if I could carry only one?",
+            "What does friendship ask of us when we cannot change the outcome?"
+          ],
+          [
+            "The Hobbit",
+            "J.R.R. Tolkien",
+            "<span class=\"cover\"><img src=\"assets/covers/hobbit.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "Bilbo earns trust in small, inconvenient moments when turning back would be easier.",
+            "The thought of home makes the adventure matter. I keep noticing the meals he misses.",
+            "Giving up a treasure to prevent a fight is a quiet form of leadership."
+          ],
+          [
+            "Piranesi",
+            "Susanna Clarke",
+            "<span class=\"cover\"><img src=\"assets/covers/piranesi.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "The journals make a map out of repeated attention. Returning to a place can be a creative act.",
+            "The tides give the day a shape. I wonder what rhythms I would notice without a clock.",
+            "A useful mindfulness exercise for a familiar room might be to name three details I have never written down."
+          ],
+          [
+            "Stories of Your Life and Others",
+            "Ted Chiang",
+            "<span class=\"cover\"><img src=\"assets/covers/arrival.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "Learning a language can change what a person notices about time.",
+            "If I knew which ordinary afternoon I would miss, how would I spend it?",
+            "Memory usually looks backward. The strange beauty here is imagining it facing the other way."
+          ],
+          [
+            "Sapiens",
+            "Yuval Noah Harari",
+            "<span class=\"cover\"><img src=\"assets/covers/sapiens.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "The stories people agree on can make strangers cooperate across enormous distances.",
+            "Trust shows up in everyday exchanges long before I think to call it that.",
+            "I want to ask who benefits when a story about progress becomes common sense."
+          ],
+          [
+            "Meditations",
+            "Marcus Aurelius",
+            "<span class=\"cover\"><img src=\"assets/covers/meditations.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "My first judgment about an interruption often costs more time than the interruption itself.",
+            "Mindfulness for a difficult conversation begins with hearing the last few words before I prepare an answer.",
+            "Leadership test for a bad day. Can I take correction in front of the people I lead?"
+          ],
+          [
+            "Deep Work",
+            "Cal Newport",
+            "<span class=\"cover\"><img src=\"assets/covers/deep.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "Every open inbox makes a small claim on my attention before a single message arrives.",
+            "Experiment for Monday. Give the first hour to one hard paragraph and leave the phone outside.",
+            "A short shutdown ritual might help me trust that unfinished work has a place to wait."
+          ],
+          [
+            "Atomic Habits",
+            "James Clear",
+            "<span class=\"cover\"><img src=\"assets/covers/atomic.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "The environment votes on my habits. Leave a book where I usually reach for the remote.",
+            "Change one small cue and see which decisions disappear from the morning.",
+            "Practice is easier to repeat when the first step is small enough for a tired day."
+          ],
+          [
+            "Four Thousand Weeks",
+            "Oliver Burkeman",
+            "<span class=\"cover\"><img src=\"assets/covers/time.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "A calendar is a record of decisions about what I will let go.",
+            "Saving time for what? I want the answer on the calendar before I optimize anything.",
+            "Attention is how I spend a life. The weekly report can wait until after the walk."
+          ],
+          [
+            "The Creative Act",
+            "Rick Rubin",
+            "<span class=\"cover\"><img src=\"assets/covers/creativity.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "The first draft needs privacy. Showing it too soon turns the next decision into a performance.",
+            "Creativity might be a habit of collecting details before I know what they are for.",
+            "Before adding anything to the piece, take one sound away and listen again."
+          ],
+          [
+            "The Odyssey",
+            "Homer",
+            "<span class=\"cover\"><img src=\"assets/covers/odyssey.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "The journey home keeps changing the traveler. What would it mean to arrive unchanged?",
+            "Odysseus knows his future self will want to hear the Sirens. Decisions can be made in advance.",
+            "The little details of a shared life carry more weight than a grand declaration of identity."
+          ],
+          [
+            "Invisible Cities",
+            "Italo Calvino",
+            "<span class=\"cover\"><img src=\"assets/covers/invisible.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "A city made of memories will look different to each visitor. Which corner of mine would I describe first?",
+            "Creativity prompt for the train. Describe this town entirely through what people carry.",
+            "Marco Polo seems to find a trace of home in every city he describes."
+          ],
+          [
+            "Educated",
+            "Tara Westover",
+            "<span class=\"cover\"><img src=\"assets/covers/educated.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "Education can change the words available for telling a family story.",
+            "Memory is complicated when people I love remember the same afternoon differently.",
+            "Who gave me permission to ask my first serious question?"
+          ],
+          [
+            "The Overstory",
+            "Richard Powers",
+            "<span class=\"cover\"><img src=\"assets/covers/overstory.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "A tree makes a human deadline look strange. What kind of decisions would I make on a longer clock?",
+            "Attention shifts when the forest becomes a character in its own right.",
+            "The family photographs turn time into something you can see in the branches."
+          ],
+          [
+            "Circe",
+            "Madeline Miller",
+            "<span class=\"cover\"><img src=\"assets/covers/circe.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "Circe changes a punishment into a place to practice her craft.",
+            "The power I remember most is the patience of learning one plant at a time.",
+            "I want to borrow this version of courage for a project nobody else understands yet."
+          ],
+          [
+            "The Left Hand of Darkness",
+            "Ursula K. Le Guin",
+            "<span class=\"cover\"><img src=\"assets/covers/left.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "Trust on the ice grows through shared work, long before the two travelers agree about everything.",
+            "The cold changes the scale of every decision. Shelter first, explanations later.",
+            "Leadership might mean learning to read a situation in somebody else’s language."
+          ],
+          [
+            "Project Hail Mary",
+            "Andy Weir",
+            "<span class=\"cover\"><img src=\"assets/covers/project.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "Grace and Rocky build a language out of experiments. Collaboration starts with a way to check for understanding.",
+            "Trust grows faster when both sides can test a prediction together.",
+            "I like the idea of treating a misunderstanding as the start of a new experiment."
+          ],
+          [
+            "Rest",
+            "Alex Soojung-Kim Pang",
+            "<span class=\"cover\"><img src=\"assets/covers/rest.jpg\" alt=\"\" width=\"180\" height=\"270\"></span>",
+            "Leaving the desk can be part of the work. The walk gives an unfinished idea a second setting.",
+            "Creativity needs an interval between gathering material and deciding what it means.",
+            "If I protect time to work, I can also protect time to recover."
+          ]
+        ]
+      }
+    </script>
+    <script src="assets/page.js"></script>
+  </body>
+</html>
